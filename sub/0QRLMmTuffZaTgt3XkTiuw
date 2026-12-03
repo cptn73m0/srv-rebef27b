@@ -1,10 +1,10 @@
 #name: VK test
-#update: 1796263682
+#update: 1796274102
 #refresh: 10m
 #used: 0b
 #available: unlimited
 
-olcrtc://vkcalls?vp8channel<vp8-fps=60>@https://vk.ru/call/join/PXcoybzzizk1SLnZ1Gus6SYy6bX0Wmc73pXkqSjIDyA#7f039ed8156dc138c7331c34dece510e132f55bce8af5f78e2356f32b9111163$VK-panel-v2
+olcrtc://vkcalls?vp8channel<vp8-fps=60>@https://vk.ru/call/join/CqRAXRjLNMzWPcKiqWMhx3oO-vE0ZRZmlXGHnZWSpW4#7f039ed8156dc138c7331c34dece510e132f55bce8af5f78e2356f32b9111163$VK-panel-v2
 ##name: VK-entry-v2
 ##used: 0b
 ##available: unlimited
