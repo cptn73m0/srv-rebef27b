@@ -11,3 +11,6 @@ olcrtc://jitsi?datachannel@meet.ffmuc.net/olcrtc-954f5b41#f15c839caff34cf99e5003
 ##name: Jitsi-public
 ##used: 0b
 ##available: unlimited
+
+vless://bbef1df0-c3f9-4b27-a866-1752259e03bc@vps.denuwa.ru:34443?encryption=none&security=reality&sni=cdn.jsdelivr.net&fp=chrome&pbk=ZWQPW82aSDOXhlMUiKH3tsnDb1qhBYtX9iC25-8Y9mw&sid=0ede50cd&type=tcp#Reality-CDN
+##name: Reality-CDN
