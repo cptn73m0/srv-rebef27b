@@ -9,3 +9,8 @@ olcrtc://jitsi?datachannel@meet.denuwa.ru/olcrtc-home-7f3a#4942aa7f6fba298edcaf4
 
 vless://8bddd0a8-92fa-4792-a863-4c4f1a21a1f1@vps.denuwa.ru:443?encryption=none&security=tls&sni=vps.denuwa.ru&fp=chrome&type=xhttp&host=vps.denuwa.ru&path=%2Fvpn&mode=packet-up#rdr2coop
 ##name: rdr2coop
+
+olcrtc://jitsi?datachannel@meet.denuwa.ru/olcrtc-home-7f3a#f15c839caff34cf99e5003875e44478847b18d0d2897cb4f4149871367f24f31$Jitsi-public
+##name: Jitsi-public
+##used: 0b
+##available: unlimited
