@@ -4,13 +4,13 @@
 #used: 0b
 #available: unlimited
 
-olcrtc://vkcalls?vp8channel<vp8-fps=60>@https://vk.ru/call/join/CqRAXRjLNMzWPcKiqWMhx3oO-vE0ZRZmlXGHnZWSpW4#7f039ed8156dc138c7331c34dece510e132f55bce8af5f78e2356f32b9111163$VK-panel-v2
-##name: VK-entry-v2
-##used: 0b
-##available: unlimited
-
 olcrtc://jitsi?datachannel@meet.denuwa.ru/olcrtc-home-7f3a#4942aa7f6fba298edcaf4e84f9d8714afe772bbc2722d304db070486a8365bf3
 ##name: Jitsi-home
 
 vless://8bddd0a8-92fa-4792-a863-4c4f1a21a1f1@vps.denuwa.ru:443?encryption=none&security=tls&sni=vps.denuwa.ru&fp=chrome&type=xhttp&host=vps.denuwa.ru&path=%2Fvpn&mode=packet-up#rdr2coop
 ##name: rdr2coop
+
+olcrtc://telemost?vp8channel<vp8-batch=8&vp8-fps=15>@24105890911962#f48f76abeb93f946f46a548c5a8f1ec87e571ae260919a3ee13666747ce27b25$Telemost
+##name: Telemost
+##used: 0b
+##available: unlimited
