@@ -11,3 +11,9 @@ olcrtc://jitsi?datachannel@meet.ffmuc.net/olcrtc-954f5b41#f15c839caff34cf99e5003
 ##name: Jitsi-public
 ##used: 0b
 ##available: unlimited
+
+olcrtc://vkteams?videochannel@42mOfqPCwsGf22Mw_NUt540jNWfGffGbo6wo_3ZMGYThhthM-GN8DMHg#0f451ced0a852554a0b2d4438c9aebc290d3dab19f3552c09db6061656132098$VK-Teams
+##name: VK-Teams
+##comment: vkteams test (PR #90)
+##used: 0b
+##available: 0b
